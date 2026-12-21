@@ -14,9 +14,11 @@ Headline outcomes and the 2025, 2027, and 2030 roadmap phases are stored separat
 
 ## Baseline source
 
-The baseline is the user-supplied PDF titled *Sarawak Digital Economy Blueprint 2030*, prepared by the Sarawak Government, first published in 2023, and published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.
+The baseline is *Sarawak Digital Economy Blueprint 2030*, prepared by the Sarawak Government, first published in 2023, and published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.
 
-The PDF must not be copied into public assets. Each initiative records its printed Blueprint page so the transcription can be checked against the source.
+The PDF must not be copied into the repository or public assets. Bibliographic citation belongs on the About (`/updates/`) Source boundary section. Each initiative records its printed Blueprint page so the transcription can be checked against the source.
+
+Lead-agency lists must include every named body on the printed `LEAD AGENCY (IES)` line, including text that wraps onto the next printed row. Preserve source plural forms such as `Private Sectors` when the PDF uses them. `npm run check:content` rejects truncated tokens such as bare `Private` and fails regressions on the audited wrap-line restorations.
 
 ## Required initiative fields
 
@@ -86,9 +88,10 @@ Canonical initiative names and source-derived Blueprint wording remain in Englis
 - horizon totals of 38 short, 48 medium, and 20 long
 - unique stable identifiers
 - required fields and valid printed pages
+- complete lead-agency lists without truncated tokens, including audited wrap-line restorations
 - the baseline status boundary
 - exactly ten unique pilot initiative records linked to real Blueprint initiative identifiers
 - exactly seven outcome observations retaining the original Blueprint targets
 - valid evidence states, reviewed dates, field-level sources, and update-to-source relationships
 
-Then run `npm run lint`, `npm run build:local`, and browser checks for all four routes.
+Then run `npm run lint`, `npm run check:site`, `npm run build:local` or `npm run build:production`, and browser checks for all four routes. Dataset freshness (`LAST_UPDATED`), `public/sitemap.xml` `lastmod`, and JSON-LD `dateModified` must move together when the baseline dataset changes.

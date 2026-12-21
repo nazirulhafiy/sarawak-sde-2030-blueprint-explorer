@@ -24,6 +24,22 @@ const expected = {
   horizons: { short: 38, medium: 48, long: 20 },
 };
 
+/** Tokens that indicate a wrapped Blueprint lead-agency line was truncated mid-word. */
+const TRUNCATED_LEAD_AGENCY_TOKENS = new Set(["Private"]);
+
+/**
+ * Audited complete lead-agency lists for PDF lines that previously dropped a wrap.
+ * Exact order and PDF plural forms are required so regressions fail content validation.
+ */
+const REQUIRED_LEAD_AGENCIES_BY_ID = {
+  "sdb-p2-s1-i21": ["SDEC", "SCSDU", "STIU", "EPU", "SMA", "SAINS", "Private Sector"],
+  "sdb-p2-s6-i31": ["SDEC", "TEGAS", "MINTRED", "Universities", "Private Sector"],
+  "sdb-p3-s1-i33": ["MPHLG", "SMA", "Agencies", "SAINS", "Private Sectors"],
+  "sdb-p3-s1-i39": ["SCSDU", "STIU", "MAIS", "UNIFOR", "JAIS", "Jabatan Kehakiman Syariah Sarawak"],
+  "sdb-p5-s3-i90": ["MEITD", "SMA", "SDEC", "Agencies", "Private Sector", "Universities"],
+  "sdb-p5-s5-i95": ["MEITD", "HRDMU", "SMA", "CENTEXS", "TVET", "Universities", "SCOPE"],
+};
+
 function error(message) {
   errors.push(message);
 }
@@ -111,6 +127,25 @@ for (const pillar of BLUEPRINT_PILLARS) {
       }
       if (!Array.isArray(initiative?.leadAgencies) || initiative.leadAgencies.length === 0 || initiative.leadAgencies.some((agency) => !hasText(agency))) {
         error(`${label} must contain at least one lead agency.`);
+      } else {
+        for (const agency of initiative.leadAgencies) {
+          const token = agency.trim();
+          if (TRUNCATED_LEAD_AGENCY_TOKENS.has(token)) {
+            error(`${label} lead agency looks truncated: "${agency}". Prefer the full Blueprint wording such as "Private Sector".`);
+          }
+        }
+        const requiredAgencies = REQUIRED_LEAD_AGENCIES_BY_ID[initiative.id];
+        if (requiredAgencies) {
+          const actual = initiative.leadAgencies.map((agency) => agency.trim());
+          const matches =
+            actual.length === requiredAgencies.length &&
+            actual.every((agency, index) => agency === requiredAgencies[index]);
+          if (!matches) {
+            error(
+              `${label} leadAgencies must match the audited Blueprint lead line: ${requiredAgencies.join(" / ")}.`
+            );
+          }
+        }
       }
       if (!Number.isInteger(initiative?.blueprintPage) || initiative.blueprintPage < 89 || initiative.blueprintPage > 154) {
         error(`${label} has invalid printed Blueprint page: ${initiative?.blueprintPage}`);

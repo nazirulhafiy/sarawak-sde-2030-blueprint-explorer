@@ -132,7 +132,7 @@ const EN = {
       ],
       [
         "Source boundary",
-        "The user-supplied 2023 Blueprint PDF is the baseline source. Later implementation evidence is not displayed in this phase of the explorer.",
+        "The baseline source is Sarawak Digital Economy Blueprint 2030 (2023), published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.",
       ],
       [
         "Source and data use",
@@ -253,7 +253,7 @@ const MS = {
       ],
       [
         "Batas sumber",
-        "PDF Blueprint 2023 yang dibekalkan pengguna ialah sumber asas. Bukti pelaksanaan kemudian tidak dipaparkan dalam fasa peneroka ini.",
+        "Sumber asas ialah Sarawak Digital Economy Blueprint 2030 (2023), diterbitkan oleh Economic Planning Unit Sarawak dan Sarawak Multimedia Authority.",
       ],
       [
         "Sumber dan penggunaan data",

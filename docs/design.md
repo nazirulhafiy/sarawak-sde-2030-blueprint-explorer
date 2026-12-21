@@ -21,6 +21,10 @@ English site title, home tagline, meta description, and About lead are owned onl
 
 `index.html` uses `__SITE_*__` placeholders for first paint; prerender and client `documentMetadata` replace them from route metadata and `siteCopy`. `npm run check:site` fails CI when canonical wording appears outside `data/site.json`.
 
+## About / methodology page
+
+`src/UpdatesPage.jsx` renders `copy.methodologyPage.sections` from `src/localization.js`. Each section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository.
+
 The type stack is `Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`. Inter is named in CSS and is not a self-hosted file; the browser uses it when it is installed and otherwise uses the system fallbacks.
 
 Light mode uses a white page (`#ffffff`) and SDE cobalt `#3155c6`. Dark mode uses `#121212` with brand `#8ca5ff`. Pillar accents identify Blueprint structure only:
