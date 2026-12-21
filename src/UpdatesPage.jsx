@@ -3,13 +3,6 @@ import { getUiCopy } from "./localization.js";
 import { EnvironmentBadge } from "./SiteControls.jsx";
 import SiteFooter from "./SiteFooter.jsx";
 
-function parseMethodologySection(section) {
-  const [title, text, third, fourth] = section;
-  const id = typeof third === "string" ? third : undefined;
-  const link = third && typeof third === "object" ? third : fourth && typeof fourth === "object" ? fourth : null;
-  return { title, text, id, link };
-}
-
 export default function UpdatesPage({ language, onNavigate, headingRef, returning = false }) {
   const copy = getUiCopy(language);
 
@@ -24,27 +17,12 @@ export default function UpdatesPage({ language, onNavigate, headingRef, returnin
           <p className="explorer-intro">{copy.methodologyPage.intro}</p>
         </header>
         <section className="methodology-sections">
-          {copy.methodologyPage.sections.map((section) => {
-            const { title, text, id, link } = parseMethodologySection(section);
-            return (
-              <article id={id} key={title}>
-                <h2>{title}</h2>
-                <p>{text}</p>
-                {link ? (
-                  <p>
-                    <a
-                      className="methodology-external-link"
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {link.label}
-                    </a>
-                  </p>
-                ) : null}
-              </article>
-            );
-          })}
+          {copy.methodologyPage.sections.map(([title, text, id]) => (
+            <article id={id} key={title}>
+              <h2>{title}</h2>
+              <p>{text}</p>
+            </article>
+          ))}
         </section>
         <SiteFooter copy={copy} currentPage="updates" language={language} onNavigate={onNavigate} />
       </main>

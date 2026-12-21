@@ -16,7 +16,7 @@ Headline outcomes and the 2025, 2027, and 2030 roadmap phases are stored separat
 
 The baseline is *Sarawak Digital Economy Blueprint 2030*, prepared by the Sarawak Government, first published in 2023, and published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.
 
-The PDF must not be copied into the repository or public assets. Bibliographic citation and an external host link belong on the About (`/updates/`) Source boundary section. A public host copy used for source checking is published by InvestSarawak at `https://investsarawak.gov.my/wp-content/uploads/2025/11/SarawakDigitalEconomy-Blueprint-2030.pdf`. Each initiative records its printed Blueprint page so the transcription can be checked against the source.
+The PDF must not be copied into the repository or public assets. Bibliographic citation belongs on the About (`/updates/`) Source boundary section. Each initiative records its printed Blueprint page so the transcription can be checked against the source.
 
 Lead-agency lists must include every named body on the printed `LEAD AGENCY (IES)` line, including text that wraps onto the next printed row. Preserve source plural forms such as `Private Sectors` when the PDF uses them. `npm run check:content` rejects truncated tokens such as bare `Private` and fails regressions on the audited wrap-line restorations.
 

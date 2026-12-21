@@ -23,7 +23,7 @@ English site title, home tagline, meta description, and About lead are owned onl
 
 ## About / methodology page
 
-`src/UpdatesPage.jsx` renders `copy.methodologyPage.sections` from `src/localization.js`. Each section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`), and optionally with an external-link object `{ href, label }` as the third entry when there is no id, or as the fourth entry after an id. Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023) and links out to the InvestSarawak host PDF. The explorer does not host that PDF under `public/` or elsewhere in the repository. External methodology links use `.methodology-external-link`.
+`src/UpdatesPage.jsx` renders `copy.methodologyPage.sections` from `src/localization.js`. Each section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository.
 
 The type stack is `Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`. Inter is named in CSS and is not a self-hosted file; the browser uses it when it is installed and otherwise uses the system fallbacks.
 

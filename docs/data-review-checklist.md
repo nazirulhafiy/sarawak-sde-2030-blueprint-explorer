@@ -38,4 +38,4 @@
 - [ ] keyboard expansion and filters inspected
 - [ ] 320px, 390px, tablet, and desktop widths inspected
 - [ ] no PCDS-specific copy or old domain remains in user-facing output
-- [ ] About `/updates/` Source boundary shows the 2023 bibliographic citation and an external InvestSarawak PDF link (PDF not hosted in this repo)
+- [ ] About `/updates/` Source boundary shows the 2023 bibliographic citation (PDF not hosted in this repo)
