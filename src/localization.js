@@ -132,7 +132,7 @@ const EN = {
       ],
       [
         "Source boundary",
-        "The baseline source is Sarawak Digital Economy Blueprint 2030 (2023), published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority. Later implementation evidence is not displayed in this phase of the explorer. This site cites printed Blueprint pages and does not host or redistribute the PDF.",
+        "The baseline source is Sarawak Digital Economy Blueprint 2030 (2023), published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.",
         {
           href: "https://investsarawak.gov.my/wp-content/uploads/2025/11/SarawakDigitalEconomy-Blueprint-2030.pdf",
           label: "Open the InvestSarawak host copy of Sarawak Digital Economy Blueprint 2030 (PDF)",
@@ -257,7 +257,7 @@ const MS = {
       ],
       [
         "Batas sumber",
-        "Sumber asas ialah Sarawak Digital Economy Blueprint 2030 (2023), diterbitkan oleh Economic Planning Unit Sarawak dan Sarawak Multimedia Authority. Bukti pelaksanaan kemudian tidak dipaparkan dalam fasa peneroka ini. Tapak ini merujuk halaman Blueprint bercetak dan tidak mengehos atau mengedar semula PDF tersebut.",
+        "Sumber asas ialah Sarawak Digital Economy Blueprint 2030 (2023), diterbitkan oleh Economic Planning Unit Sarawak dan Sarawak Multimedia Authority.",
         {
           href: "https://investsarawak.gov.my/wp-content/uploads/2025/11/SarawakDigitalEconomy-Blueprint-2030.pdf",
           label: "Buka salinan hos InvestSarawak bagi Sarawak Digital Economy Blueprint 2030 (PDF)",
