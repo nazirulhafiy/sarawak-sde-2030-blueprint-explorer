@@ -1184,6 +1184,20 @@ html[data-theme="dark"] .roadmap-filter-select {
 .methodology-sections article { padding: 20px; }
 .methodology-sections p { margin: 10px 0 0; line-height: 1.6; }
 
+.methodology-external-link {
+  color: var(--brand-strong);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--brand-strong) 45%, transparent);
+  text-underline-offset: 3px;
+}
+
+.methodology-external-link:hover,
+.methodology-external-link:focus-visible {
+  color: var(--brand);
+  text-decoration-color: color-mix(in srgb, var(--brand) 55%, transparent);
+}
+
 .site-footer {
   margin-top: 56px;
   padding: 0;
@@ -1689,6 +1703,7 @@ html[data-interface="v2"] .methodology-sections { margin-top: 48px; gap: 0; }
 html[data-interface="v2"] .methodology-sections article { padding: 0 0 32px; border: 0; border-radius: 0; background: transparent; }
 html[data-interface="v2"] .methodology-sections h2 { font-size: 20px; }
 html[data-interface="v2"] .methodology-sections p { max-width: 780px; font-size: 17px; line-height: 1.7; }
+html[data-interface="v2"] .methodology-sections .methodology-external-link { font-size: 17px; line-height: 1.7; }
 
 @media (max-width: 760px) {
   html[data-interface="v2"] .concept-nav { width: calc(100% - 32px); gap: 12px; }

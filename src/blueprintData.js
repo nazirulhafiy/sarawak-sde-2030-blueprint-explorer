@@ -1,7 +1,7 @@
 // Baseline transcription from the Sarawak Digital Economy Blueprint 2030 (2023).
 // Page numbers are the printed Blueprint pages, not PDF viewer indices.
 
-export const LAST_UPDATED = "2026-08-10";
+export const LAST_UPDATED = "2026-12-22";
 
 export const BLUEPRINT_META = {
   title: "Sarawak Digital Economy Blueprint 2030",
@@ -472,7 +472,8 @@ const RAW_PILLARS = [
               "STIU",
               "EPU",
               "SMA",
-              "SAINS"
+              "SAINS",
+              "Private Sector"
             ],
             "horizon": "medium",
             "blueprintPage": 100
@@ -695,7 +696,8 @@ const RAW_PILLARS = [
               "SDEC",
               "TEGAS",
               "MINTRED",
-              "Universities"
+              "Universities",
+              "Private Sector"
             ],
             "horizon": "long",
             "blueprintPage": 107
@@ -746,7 +748,8 @@ const RAW_PILLARS = [
               "MPHLG",
               "SMA",
               "Agencies",
-              "SAINS"
+              "SAINS",
+              "Private Sectors"
             ],
             "horizon": "medium",
             "blueprintPage": 109
@@ -860,7 +863,8 @@ const RAW_PILLARS = [
               "STIU",
               "MAIS",
               "UNIFOR",
-              "JAIS"
+              "JAIS",
+              "Jabatan Kehakiman Syariah Sarawak"
             ],
             "horizon": "medium",
             "blueprintPage": 112
@@ -1892,7 +1896,8 @@ const RAW_PILLARS = [
               "SMA",
               "SDEC",
               "Agencies",
-              "Private"
+              "Private Sector",
+              "Universities"
             ],
             "horizon": "short",
             "blueprintPage": 143
@@ -2005,7 +2010,9 @@ const RAW_PILLARS = [
               "HRDMU",
               "SMA",
               "CENTEXS",
-              "TVET"
+              "TVET",
+              "Universities",
+              "SCOPE"
             ],
             "horizon": "medium",
             "blueprintPage": 146

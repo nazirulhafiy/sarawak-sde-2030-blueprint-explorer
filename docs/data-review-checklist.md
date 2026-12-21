@@ -5,6 +5,9 @@
 - [ ] Initiative identity matches the printed Blueprint table.
 - [ ] Pillar and strategic action are correct.
 - [ ] Objective, description, intended outcome, target, timeline, and lead agencies preserve the source meaning.
+- [ ] Lead-agency lists are complete against the printed `LEAD AGENCY (IES)` line, including any wrapped continuation line on the next printed row.
+- [ ] No truncated lead-agency tokens remain (for example bare `Private` instead of `Private Sector` / `Private Sectors`).
+- [ ] PDF plural forms are preserved where the source uses them (for example `Private Sectors`).
 - [ ] Printed page is recorded and visually checked.
 - [ ] Horizon classification matches Table 5.1 totals.
 - [ ] No current implementation claim was inferred from the 2023 Blueprint.
@@ -25,11 +28,14 @@
 
 ## Release checks
 
-- [ ] `npm run check:content`
+- [ ] `npm run check:content` (includes lead-agency truncation and audited wrap-line regressions)
 - [ ] `npm run lint`
-- [ ] `npm run build:local`
+- [ ] `npm run check:site`
+- [ ] `npm run check:analytics` (after `npm run build:production` when validating `dist/`)
+- [ ] `npm run build:local` or `npm run build:production` as appropriate
 - [ ] canonical English routes and legacy BM entry points inspected
 - [ ] light and dark themes inspected
 - [ ] keyboard expansion and filters inspected
 - [ ] 320px, 390px, tablet, and desktop widths inspected
 - [ ] no PCDS-specific copy or old domain remains in user-facing output
+- [ ] About `/updates/` Source boundary shows the 2023 bibliographic citation and an external InvestSarawak PDF link (PDF not hosted in this repo)
