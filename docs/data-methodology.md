@@ -16,7 +16,7 @@ Headline outcomes and the 2025, 2027, and 2030 roadmap phases are stored separat
 
 The baseline is *Sarawak Digital Economy Blueprint 2030*, prepared by the Sarawak Government, first published in 2023, and published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.
 
-The PDF must not be copied into the repository or public assets. Bibliographic citation belongs on the About (`/updates/`) Source boundary section. Each initiative records its printed Blueprint page so the transcription can be checked against the source. Cards do not display that printed page. The About page lists the seven Section 4.5 outcomes and Table 4.2 phase targets as original 2023 baseline commitments.
+The PDF must not be copied into the repository or public assets. Bibliographic citation belongs on the About (`/updates/`) Source section. Each initiative records its printed Blueprint page so the transcription can be checked against the source. Cards do not display that printed page. The About page lists the seven Section 4.5 outcomes and Table 4.2 phase targets as original 2023 commitments from the Sarawak Digital Economy Blueprint 2030.
 
 Lead-agency lists must include every named body on the printed `LEAD AGENCY (IES)` line, including text that wraps onto the next printed row. Preserve source plural forms such as `Private Sectors` when the PDF uses them. `npm run check:content` rejects truncated tokens such as bare `Private` and fails regressions on the audited wrap-line restorations.
 

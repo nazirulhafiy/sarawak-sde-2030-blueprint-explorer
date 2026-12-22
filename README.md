@@ -12,7 +12,7 @@ The complete baseline makes the Blueprint easier to browse without presenting it
 - 38 short-term, 48 medium-term, and 20 long-term initiatives
 - three roadmap phases for 2025, 2027, and 2030
 
-Each initiative preserves its original objective, description, intended outcome, target, timeline, lead agencies, and printed Blueprint page. The printed page stays in the baseline dataset and is not shown on the cards. The About page lists the seven headline outcomes and Table 4.2 phase targets as original 2023 Blueprint baseline commitments.
+Each initiative preserves its original objective, description, intended outcome, target, timeline, lead agencies, and printed Blueprint page. The printed page stays in the baseline dataset and is not shown on the cards. The About page lists the seven headline outcomes and Table 4.2 phase targets as original 2023 commitments from the Sarawak Digital Economy Blueprint 2030.
 
 The interface follows the established PCDS 2030 tracker design language: stacked Sarawak Development Monitor heading, four-metric summary strip, a horizontally scrollable pillar filter that ends with the roadmap-phase picker, search, two-column expandable cards, and a split top-left classification pill. The filter strip begins with the compact `All` state. On desktop the phase picker sits at the end of the strip, so it can sit out of view until sideways scroll. On cards, the display-only split pill reads `Pillar` plus the initiative's Blueprint pillar. Pillar colours identify Blueprint structure only; they do not represent delivery status. Layout, colour, and interaction notes are in [docs/design.md](docs/design.md).
 
@@ -55,7 +55,7 @@ The site has a build step.
 ## Routes
 
 - `/` English Blueprint Explorer
-- `/updates/` English baseline and methodology note
+- `/updates/` English About this site page
 - `/bm/` and `/bm/updates/` legacy entry points that serve the English experience and canonicalise to the English routes
 - Unknown paths serve the custom `404.html` page (header, footer, Home link; `noindex`; not in the sitemap)
 

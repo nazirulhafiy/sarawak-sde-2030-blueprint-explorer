@@ -25,9 +25,9 @@ not use PCDS project content or implementation claims.
 - five colour-coded, display-only pillar classification pills in the same card-header role as the PCDS tracker's Sector and Enabler pills
 - original objectives, descriptions, intended outcomes, targets, timelines, and lead agencies on expanded cards; printed Blueprint pages remain in the baseline dataset
 - a skip link as the first tab stop, and a visible keyboard focus outline on initiative cards
-- seven headline outcomes and Table 4.2 roadmap phase targets on the About page, labelled as 2023 Blueprint baseline commitments
+- seven headline outcomes and Table 4.2 roadmap phase targets on the About page, labelled as original 2023 commitments from the Sarawak Digital Economy Blueprint 2030
 - English interface routes, with previous BM entry points temporarily serving the English experience
-- baseline and methodology route explaining the evidence boundary
+- About this site route explaining the evidence boundary
 - static pre-rendering, direct routes, theme control, and responsive layouts
 - a localized Back to top control on both routes, using a compact arrow-only button on mobile
 - route-specific search metadata, including a home title and description that name the 2023 Sarawak Digital Economy Blueprint, 106 initiatives, and 5 pillars; English-only `hreflang` links, structured data, and a validated sitemap whose `lastmod` and JSON-LD `dateModified` follow `LAST_UPDATED`
