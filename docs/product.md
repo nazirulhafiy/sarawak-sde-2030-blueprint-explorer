@@ -26,7 +26,6 @@ not use PCDS project content or implementation claims.
 - original objectives, descriptions, intended outcomes, targets, timelines, and lead agencies on expanded cards; printed Blueprint pages remain in the baseline dataset
 - a skip link as the first tab stop, and a visible keyboard focus outline on initiative cards
 - seven headline outcomes and Table 4.2 roadmap phase targets on the About page, labelled as 2023 Blueprint baseline commitments
-- a visible `2023 Blueprint baseline · Site updated` line using `LAST_UPDATED` on the About page
 - English interface routes, with previous BM entry points temporarily serving the English experience
 - baseline and methodology route explaining the evidence boundary
 - static pre-rendering, direct routes, theme control, and responsive layouts

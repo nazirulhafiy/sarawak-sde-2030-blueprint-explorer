@@ -1,4 +1,4 @@
-import { BLUEPRINT_OUTCOMES, LAST_UPDATED, ROADMAP_PHASES } from "./blueprintData.js";
+import { BLUEPRINT_OUTCOMES, ROADMAP_PHASES } from "./blueprintData.js";
 import { getAppEnvironment } from "./environment.js";
 import { getUiCopy } from "./localization.js";
 import { EnvironmentBadge } from "./SiteControls.jsx";
@@ -16,9 +16,6 @@ export default function UpdatesPage({ language, onNavigate, headingRef, returnin
             {copy.methodologyPage.title}
           </h1>
           <p className="explorer-intro">{copy.methodologyPage.intro}</p>
-          <p className="tracker-last-updated baseline-freshness">
-            {copy.header.baselineRelease} {LAST_UPDATED}
-          </p>
         </header>
         <section className="methodology-sections">
           <article className="blueprint-outcomes" id="blueprint-outcomes">
