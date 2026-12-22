@@ -12,7 +12,7 @@ The complete baseline makes the Blueprint easier to browse without presenting it
 - 38 short-term, 48 medium-term, and 20 long-term initiatives
 - three roadmap phases for 2025, 2027, and 2030
 
-Each initiative preserves its original objective, description, intended outcome, target, timeline, lead agencies, and printed Blueprint page.
+Each initiative preserves its original objective, description, intended outcome, target, timeline, lead agencies, and printed Blueprint page. Expanded cards show the printed page. The About page lists the seven headline outcomes and Table 4.2 phase targets as original 2023 Blueprint baseline commitments.
 
 The interface follows the established PCDS 2030 tracker design language: stacked Sarawak Development Monitor heading, four-metric summary strip, a horizontally scrollable pillar filter with right-aligned search, two-column expandable cards, and a split top-left classification pill. The filter strip begins with the compact `All` state and retains the roadmap-phase picker alongside the five pillars. On cards, the display-only split pill reads `Pillar` plus the initiative's Blueprint pillar. Pillar colours identify Blueprint structure only; they do not represent delivery status. Layout, colour, and interaction notes are in [docs/design.md](docs/design.md).
 

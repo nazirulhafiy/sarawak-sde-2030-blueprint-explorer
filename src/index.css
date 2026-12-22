@@ -1084,6 +1084,13 @@ html[data-theme="dark"] .roadmap-filter-select {
   margin: 18px 0 0;
 }
 
+.initiative-naming-note {
+  margin: 12px 0 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
 .initiative-facts div {
   min-width: 0;
   padding: 10px;
@@ -1183,6 +1190,43 @@ html[data-theme="dark"] .roadmap-filter-select {
 .methodology-sections { display: grid; gap: 12px; }
 .methodology-sections article { padding: 20px; }
 .methodology-sections p { margin: 10px 0 0; line-height: 1.6; }
+
+.baseline-source-note {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.blueprint-outcomes ol,
+.roadmap-phases ul {
+  margin: 12px 0 0;
+  padding-left: 1.2em;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.blueprint-outcomes li + li,
+.roadmap-phases li + li { margin-top: 6px; }
+
+.roadmap-phase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.roadmap-phase-grid h3 {
+  margin: 0 0 8px;
+  color: var(--text-strong);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.roadmap-phase-grid ul { margin-top: 0; }
+
+.updates-main .baseline-freshness {
+  margin: 16px 0 0;
+  text-align: left;
+}
 
 .site-footer {
   margin-top: 56px;
@@ -1415,6 +1459,7 @@ body:has(.environment-badge) .back-to-top {
     white-space: normal;
   }
   .initiative-facts { grid-template-columns: 1fr; }
+  .roadmap-phase-grid { grid-template-columns: 1fr; }
   .site-footer-main { grid-template-columns: minmax(0, 1fr); }
   .site-footer-summary,
   .site-footer-nav { padding: 22px 20px; }
@@ -1689,6 +1734,13 @@ html[data-interface="v2"] .methodology-sections { margin-top: 48px; gap: 0; }
 html[data-interface="v2"] .methodology-sections article { padding: 0 0 32px; border: 0; border-radius: 0; background: transparent; }
 html[data-interface="v2"] .methodology-sections h2 { font-size: 20px; }
 html[data-interface="v2"] .methodology-sections p { max-width: 780px; font-size: 17px; line-height: 1.7; }
+html[data-interface="v2"] .blueprint-outcomes ol,
+html[data-interface="v2"] .roadmap-phases li { max-width: 780px; font-size: 17px; line-height: 1.7; }
+html[data-interface="v2"] .roadmap-phase-grid { max-width: 780px; }
+html[data-interface="v2"] .updates-main .baseline-freshness {
+  margin: 18px 0 0;
+  text-align: left;
+}
 
 @media (max-width: 760px) {
   html[data-interface="v2"] .concept-nav { width: calc(100% - 32px); gap: 12px; }
@@ -1714,6 +1766,7 @@ html[data-interface="v2"] .methodology-sections p { max-width: 780px; font-size:
   html[data-interface="v2"] .initiative-card { border-radius: 18px; }
   html[data-interface="v2"] .updates-main > header { padding: 48px 0 32px; }
   html[data-interface="v2"] .methodology-sections { margin-top: 32px; }
+  html[data-interface="v2"] .roadmap-phase-grid { grid-template-columns: 1fr; }
 }
 
 /* Load state is selected in the head, before prerendered content is painted. */

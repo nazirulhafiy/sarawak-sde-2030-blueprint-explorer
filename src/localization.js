@@ -42,7 +42,7 @@ const EN = {
     intro: SITE_COPY.tagline,
     baselineNotice:
       "An independent explorer with original targets, timelines and lead agencies.",
-    baselineRelease: "Last updated:",
+    baselineRelease: "2023 Blueprint baseline · Site updated",
   },
   metrics: {
     label: "Blueprint summary",
@@ -52,8 +52,21 @@ const EN = {
     phases: "Roadmap phases",
   },
   context: { label: "Blueprint roadmap and outcomes" },
-  roadmap: { label: "Blueprint roadmap phases", title: "Roadmap phases" },
-  outcomes: { title: "Blueprint outcomes" },
+  roadmap: {
+    label: "Blueprint roadmap phases",
+    title: "Roadmap phases",
+    source: "Table 4.2, printed page 82. Original 2023 Blueprint baseline commitments, not current implementation status.",
+  },
+  outcomes: {
+    title: "Blueprint outcomes",
+    source: "Section 4.5, printed pages 77–78. Original 2023 Blueprint baseline commitments, including the published RM and job figures. Not current implementation status.",
+  },
+  namingNote: {
+    title: "Naming note",
+    body: "The 2023 Blueprint names SIOC as the Sarawak Integrated Operation Centre. Later Sarawak 13th Malaysia Plan (2026–2030) text uses Sarawak Intelligent Operations Centre. PEDi, named in the 2023 Blueprint, was later renamed NADI (Pusat Sebaran Maklumat Nasional) from 1 March 2024. This explorer keeps the 2023 Blueprint names.",
+    sioc: "Naming note: the 2023 Blueprint uses Sarawak Integrated Operation Centre (SIOC). Later 13MP text uses Sarawak Intelligent Operations Centre. This card keeps the 2023 Blueprint name.",
+    pedi: "Naming note: the 2023 Blueprint uses PEDi. PEDi was later renamed NADI. This card keeps the 2023 Blueprint name.",
+  },
   filters: {
     label: "Filter initiatives",
     search: "Search",
@@ -88,6 +101,7 @@ const EN = {
     outcomes: "Intended outcomes",
     target: "Blueprint target",
     targetSummary: "Target",
+    blueprintPage: "Printed Blueprint page",
     expand: (name) => `View Blueprint commitment for ${name}`,
     collapse: (name) => `Hide Blueprint commitment for ${name}`,
   },
@@ -120,7 +134,7 @@ const EN = {
     sections: [
       [
         "What this release contains",
-        "The original five pillars, 31 strategic actions, 106 initiatives, three roadmap phases, seven Blueprint outcomes and printed page references.",
+        "The original five pillars, 31 strategic actions, 106 initiatives, three roadmap phases, seven Blueprint outcomes and printed page references. The seven outcomes and Table 4.2 phase targets are listed on this page. Expanded initiative cards show the printed Blueprint page.",
       ],
       [
         "What it does not claim",
@@ -128,7 +142,7 @@ const EN = {
       ],
       [
         "How initiative cards are structured",
-        "Each card preserves its pillar, strategic action, objective, description, intended outcomes, original target, timeline and named lead agencies.",
+        "Each card preserves its pillar, strategic action, objective, description, intended outcomes, original target, timeline, named lead agencies and printed Blueprint page.",
       ],
       [
         "Source boundary",
@@ -165,7 +179,7 @@ const MS = {
     intro: "Inisiatif di bawah Blueprint Ekonomi Digital Sarawak 2030, di satu tempat.",
     baselineNotice:
       "Peneroka bebas dengan sasaran, garis masa asal dan agensi peneraju.",
-    baselineRelease: "Kemas kini terakhir:",
+    baselineRelease: "Asas Blueprint 2023 · Laman dikemas kini",
   },
   metrics: {
     label: "Ringkasan Blueprint",
@@ -175,8 +189,21 @@ const MS = {
     phases: "Fasa hala tuju",
   },
   context: { label: "Hala tuju dan hasil Blueprint" },
-  roadmap: { label: "Fasa hala tuju Blueprint", title: "Fasa hala tuju" },
-  outcomes: { title: "Hasil Blueprint" },
+  roadmap: {
+    label: "Fasa hala tuju Blueprint",
+    title: "Fasa hala tuju",
+    source: "Jadual 4.2, halaman bercetak 82. Komitmen asas Blueprint 2023 yang asal, bukan status pelaksanaan semasa.",
+  },
+  outcomes: {
+    title: "Hasil Blueprint",
+    source: "Seksyen 4.5, halaman bercetak 77–78. Komitmen asas Blueprint 2023 yang asal, termasuk angka RM dan pekerjaan yang diterbitkan. Bukan status pelaksanaan semasa.",
+  },
+  namingNote: {
+    title: "Nota penamaan",
+    body: "Blueprint 2023 menamakan SIOC sebagai Sarawak Integrated Operation Centre. Teks Pelan Malaysia Ketiga Belas Sarawak (2026–2030) kemudian menggunakan Sarawak Intelligent Operations Centre. PEDi, yang dinamakan dalam Blueprint 2023, kemudian dinamakan semula sebagai NADI (Pusat Sebaran Maklumat Nasional) mulai 1 Mac 2024. Peneroka ini mengekalkan nama Blueprint 2023.",
+    sioc: "Nota penamaan: Blueprint 2023 menggunakan Sarawak Integrated Operation Centre (SIOC). Teks 13MP kemudian menggunakan Sarawak Intelligent Operations Centre. Kad ini mengekalkan nama Blueprint 2023.",
+    pedi: "Nota penamaan: Blueprint 2023 menggunakan PEDi. PEDi kemudian dinamakan semula sebagai NADI. Kad ini mengekalkan nama Blueprint 2023.",
+  },
   filters: {
     label: "Tapis inisiatif",
     search: "Carian",
@@ -215,6 +242,7 @@ const MS = {
     outcomes: "Hasil yang dimaksudkan",
     target: "Sasaran Blueprint",
     targetSummary: "Sasaran",
+    blueprintPage: "Halaman Blueprint bercetak",
     expand: (name) => `Lihat komitmen Blueprint untuk ${name}`,
     collapse: (name) => `Sembunyikan komitmen Blueprint untuk ${name}`,
   },
@@ -241,7 +269,7 @@ const MS = {
     sections: [
       [
         "Kandungan keluaran ini",
-        "Lima teras asal, 31 tindakan strategik, 106 inisiatif, tiga fasa hala tuju, tujuh hasil Blueprint dan rujukan halaman bercetak.",
+        "Lima teras asal, 31 tindakan strategik, 106 inisiatif, tiga fasa hala tuju, tujuh hasil Blueprint dan rujukan halaman bercetak. Tujuh hasil dan sasaran fasa Jadual 4.2 disenaraikan pada halaman ini. Kad inisiatif yang dikembangkan menunjukkan halaman Blueprint bercetak.",
       ],
       [
         "Perkara yang tidak dituntut",
@@ -249,7 +277,7 @@ const MS = {
       ],
       [
         "Struktur kad inisiatif",
-        "Setiap kad mengekalkan teras, tindakan strategik, objektif, huraian, hasil yang dimaksudkan, sasaran, garis masa asal dan agensi peneraju.",
+        "Setiap kad mengekalkan teras, tindakan strategik, objektif, huraian, hasil yang dimaksudkan, sasaran, garis masa asal, agensi peneraju dan halaman Blueprint bercetak.",
       ],
       [
         "Batas sumber",
