@@ -42,7 +42,6 @@ const EN = {
     intro: SITE_COPY.tagline,
     baselineNotice:
       "An independent explorer with original targets, timelines and lead agencies.",
-    baselineRelease: "2023 Blueprint baseline · Site updated",
   },
   metrics: {
     label: "Blueprint summary",
@@ -179,7 +178,6 @@ const MS = {
     intro: "Inisiatif di bawah Blueprint Ekonomi Digital Sarawak 2030, di satu tempat.",
     baselineNotice:
       "Peneroka bebas dengan sasaran, garis masa asal dan agensi peneraju.",
-    baselineRelease: "Asas Blueprint 2023 · Laman dikemas kini",
   },
   metrics: {
     label: "Ringkasan Blueprint",

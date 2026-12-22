@@ -41,4 +41,4 @@
 - [ ] About `/updates/` Source boundary shows the 2023 bibliographic citation (PDF not hosted in this repo; no InvestSarawak PDF link)
 - [ ] About page lists the seven outcomes and Table 4.2 phase targets as 2023 baseline commitments
 - [ ] Printed Blueprint pages remain recorded on each initiative and are not shown on collapsed or expanded cards
-- [ ] About shows `2023 Blueprint baseline · Site updated` with `LAST_UPDATED`
+- [ ] About header does not show `2023 Blueprint baseline · Site updated`; `LAST_UPDATED` still drives sitemap `lastmod` and JSON-LD `dateModified`

@@ -25,7 +25,7 @@ The home document title is `SITE_DOCUMENT_TITLE` in `src/siteCopy.js`: `Sarawak 
 
 ## About / methodology page
 
-`src/UpdatesPage.jsx` renders the seven Blueprint outcomes, Table 4.2 phase targets, and the naming note from `src/blueprintData.js` and `src/localization.js`, then `copy.methodologyPage.sections`. Each methodology section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository, and the Source boundary does not link an external PDF file.
+`src/UpdatesPage.jsx` renders the seven Blueprint outcomes, Table 4.2 phase targets, and the naming note from `src/blueprintData.js` and `src/localization.js`, then `copy.methodologyPage.sections`. The About header shows the page title and intro only. It does not show a `2023 Blueprint baseline · Site updated` line. `LAST_UPDATED` remains the dataset date used by the sitemap and JSON-LD. Each methodology section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository, and the Source boundary does not link an external PDF file.
 
 The type stack is `Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`. Inter is named in CSS and is not a self-hosted file; the browser uses it when it is installed and otherwise uses the system fallbacks.
 
@@ -114,7 +114,7 @@ Where a later public name differs from the 2023 Blueprint, the expanded card kee
 
 ## Baseline commitments on About
 
-The About (`/updates/`) page lists the seven headline outcomes from Section 4.5 (printed pages 77–78), including the published RM and job figures, and the Table 4.2 roadmap phase targets for 2025, 2027, and 2030 (printed page 82). Both lists are labelled as original 2023 Blueprint baseline commitments, not current implementation status. The same page carries the SIOC / PEDi naming note and the baseline freshness line. Source boundary remains a bibliographic citation of the 2023 Blueprint without a hosted PDF or an InvestSarawak file link.
+The About (`/updates/`) page lists the seven headline outcomes from Section 4.5 (printed pages 77–78), including the published RM and job figures, and the Table 4.2 roadmap phase targets for 2025, 2027, and 2030 (printed page 82). Both lists are labelled as original 2023 Blueprint baseline commitments, not current implementation status. The same page carries the SIOC / PEDi naming note. The About header does not show a baseline freshness line. Source boundary remains a bibliographic citation of the 2023 Blueprint without a hosted PDF or an InvestSarawak file link.
 
 ## Colour and interaction
 
