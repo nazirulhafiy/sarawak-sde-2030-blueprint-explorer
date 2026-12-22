@@ -8,7 +8,7 @@ function siteAttributionPhrase() {
 }
 
 function dataUseBodyEn() {
-  return `The Sarawak Digital Economy Blueprint 2030 remains the work of the Sarawak Government and its named publishers. This independent explorer does not redistribute or relicense the original publication. The explorer's original dataset structure, arrangement and added metadata may be reused with attribution to ${siteAttributionPhrase()} and a link to sde2030.com. Source-derived wording remains subject to the rights of its original publisher. The dataset must not be represented as official or as verified current implementation status.`;
+  return `The Sarawak Digital Economy Blueprint 2030 remains the work of the Sarawak Government and its named publishers. This independent explorer does not copy or reissue the original publication, or give anyone a new licence to use it. This explorer's own organisation of the information, and the extra details added here, may be reused with credit to ${siteAttributionPhrase()} and a link to sde2030.com. Wording taken from the original publication remains subject to the rights of its original publisher. This information must not be presented as official, or as a checked record of current progress.`;
 }
 
 function dataUseBodyMs() {
@@ -54,15 +54,15 @@ const EN = {
   roadmap: {
     label: "Blueprint roadmap phases",
     title: "Roadmap phases",
-    source: "Table 4.2, printed page 82. Original 2023 Blueprint baseline commitments, not current implementation status.",
+    source: "Table 4.2, printed page 82. Original 2023 commitments from the Sarawak Digital Economy Blueprint 2030, not current progress.",
   },
   outcomes: {
     title: "Blueprint outcomes",
-    source: "Section 4.5, printed pages 77–78. Original 2023 Blueprint baseline commitments, including the published RM and job figures. Not current implementation status.",
+    source: "Section 4.5, printed pages 77–78. Original 2023 commitments from the Sarawak Digital Economy Blueprint 2030, including the published RM and job figures. These are not current progress.",
   },
   namingNote: {
     title: "Naming note",
-    body: "The 2023 Blueprint names SIOC as the Sarawak Integrated Operation Centre. Later Sarawak 13th Malaysia Plan (2026–2030) text uses Sarawak Intelligent Operations Centre. PEDi, named in the 2023 Blueprint, was later renamed NADI (Pusat Sebaran Maklumat Nasional) from 1 March 2024. This explorer keeps the 2023 Blueprint names.",
+    body: "The Sarawak Digital Economy Blueprint 2030, first published in 2023, names SIOC as the Sarawak Integrated Operation Centre. Later Sarawak 13th Malaysia Plan (2026–2030) text uses Sarawak Intelligent Operations Centre. PEDi, named in that 2023 document, was later renamed NADI (Pusat Sebaran Maklumat Nasional) from 1 March 2024. This explorer keeps the 2023 names.",
     sioc: "Naming note: the 2023 Blueprint uses Sarawak Integrated Operation Centre (SIOC). Later 13MP text uses Sarawak Intelligent Operations Centre. This card keeps the 2023 Blueprint name.",
     pedi: "Naming note: the 2023 Blueprint uses PEDi. PEDi was later renamed NADI. This card keeps the 2023 Blueprint name.",
   },
@@ -128,24 +128,24 @@ const EN = {
   },
   methodologyPage: {
     back: "Blueprint explorer",
-    title: "Baseline & methodology",
+    title: "About this site",
     intro: SITE_COPY.about_lead,
     sections: [
       [
-        "What this release contains",
-        "The original five pillars, 31 strategic actions, 106 initiatives, three roadmap phases, seven Blueprint outcomes and printed page references. The seven outcomes and Table 4.2 phase targets are listed on this page.",
+        "What this site contains",
+        "This site contains the original five pillars, 31 strategic actions, 106 initiatives, three roadmap phases, seven outcomes and printed page references from the Sarawak Digital Economy Blueprint 2030. The seven outcomes and Table 4.2 phase targets are listed on this page.",
       ],
       [
-        "What it does not claim",
-        "This release does not assess current implementation, certify completion or infer progress from an original target or timeline.",
+        "What this site does not do",
+        "This site does not judge current progress, confirm that work is finished, or treat an original target or timeline as proof of progress.",
       ],
       [
         "How initiative cards are structured",
-        "Each card preserves its pillar, strategic action, objective, description, intended outcomes, original target, timeline and named lead agencies. Printed Blueprint pages remain recorded in the baseline dataset.",
+        "Each card preserves its pillar, strategic action, objective, description, intended outcomes, original target, timeline and named lead agencies. Printed pages from the Sarawak Digital Economy Blueprint 2030 remain recorded with each initiative.",
       ],
       [
-        "Source boundary",
-        "The baseline source is Sarawak Digital Economy Blueprint 2030 (2023), published by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.",
+        "Source",
+        "The source is the Sarawak Digital Economy Blueprint 2030, first published in 2023 by Economic Planning Unit Sarawak and Sarawak Multimedia Authority.",
       ],
       [
         "Source and data use",
@@ -153,8 +153,8 @@ const EN = {
         "data-use",
       ],
       [
-        "Language boundary",
-        "The public interface is currently available in English only.",
+        "Language",
+        "This site is currently available in English only.",
       ],
     ],
   },

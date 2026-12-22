@@ -6,7 +6,7 @@ const methodologyAlternates = [{ hreflang: "en-MY", routeId: "updates" }, { href
 const trackerMetadata = getUiCopy("en").metadata;
 const notFoundCopy = getUiCopy("en").notFoundPage;
 const methodologyMetadata = {
-  title: "SDE 2030 Baseline & Methodology | Sarawak Development Monitor",
+  title: "About | Sarawak Digital Economy Blueprint 2030",
   description: `How the independent ${SITE_COPY.title} presents the original 2023 hierarchy, initiatives, targets and timelines without inferring current implementation.`,
 };
 /** Prerendered into dist/404.html for GitHub Pages. Kept out of STATIC_ROUTES so it stays out of the sitemap. */

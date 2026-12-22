@@ -2,7 +2,7 @@
 
 ## Current interface
 
-The public site is an English-only Vite and React explorer. `src/Site.jsx` is the shell: sticky navigation, theme control, mobile menu, and client-side route changes. `src/App.jsx` is the Blueprint explorer (summary, filters, initiative cards). `src/UpdatesPage.jsx` is the baseline and methodology page. `src/SiteFooter.jsx` and `src/BackToTop.jsx` appear on both routes. `src/SiteControls.jsx` supplies the pillar pill, theme toggle, and environment badge. `LanguageToggle` exists in that file and is not mounted.
+The public site is an English-only Vite and React explorer. `src/Site.jsx` is the shell: sticky navigation, theme control, mobile menu, and client-side route changes. `src/App.jsx` is the Blueprint explorer (summary, filters, initiative cards). `src/UpdatesPage.jsx` is the About page. `src/SiteFooter.jsx` and `src/BackToTop.jsx` appear on both routes. `src/SiteControls.jsx` supplies the pillar pill, theme toggle, and environment badge. `LanguageToggle` exists in that file and is not mounted.
 
 `index.html` sets the first-paint theme and intro state and reserves the compact
 navbar layout in critical CSS, then `scripts/prerender.mjs` writes the static routes.
@@ -23,9 +23,9 @@ The home document title is `SITE_DOCUMENT_TITLE` in `src/siteCopy.js`: `Sarawak 
 
 `index.html` uses `__SITE_*__` placeholders for first paint; prerender and client `documentMetadata` replace them from route metadata and `siteCopy`. `npm run check:site` fails CI when canonical wording appears outside `data/site.json`.
 
-## About / methodology page
+## About this site page
 
-`src/UpdatesPage.jsx` renders the seven Blueprint outcomes, Table 4.2 phase targets, and the naming note from `src/blueprintData.js` and `src/localization.js`, then `copy.methodologyPage.sections`. The About header shows the page title and intro only. It does not show a `2023 Blueprint baseline · Site updated` line. `LAST_UPDATED` remains the dataset date used by the sitemap and JSON-LD. Each methodology section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository, and the Source boundary does not link an external PDF file.
+`src/UpdatesPage.jsx` renders the seven Blueprint outcomes, Table 4.2 phase targets, and the naming note from `src/blueprintData.js` and `src/localization.js`, then `copy.methodologyPage.sections`. The About header shows the page title `About this site` and the intro only. The browser tab title for `/updates/` and `/bm/updates/` is `About | Sarawak Digital Economy Blueprint 2030`. The About header does not show a `2023 Blueprint baseline · Site updated` line. `LAST_UPDATED` remains the dataset date used by the sitemap and JSON-LD. Each About section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). The Source section cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, first published in 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository, and the Source section does not link an external PDF file.
 
 The type stack is `Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`. Inter is named in CSS and is not a self-hosted file; the browser uses it when it is installed and otherwise uses the system fallbacks.
 
@@ -74,7 +74,7 @@ entrances remain as documented under Motion refinement.
 2. Four-column summary strip for pillars, roadmap phases, actions, and initiatives
 3. Pillar, roadmap-phase, and search controls
 4. Expandable initiative cards
-5. Hero-aligned product summary, methodology navigation, and independent attribution footer
+5. Hero-aligned product summary, About navigation, and independent attribution footer
 
 ## Cards
 
@@ -114,7 +114,7 @@ Where a later public name differs from the 2023 Blueprint, the expanded card kee
 
 ## Baseline commitments on About
 
-The About (`/updates/`) page lists the seven headline outcomes from Section 4.5 (printed pages 77–78), including the published RM and job figures, and the Table 4.2 roadmap phase targets for 2025, 2027, and 2030 (printed page 82). Both lists are labelled as original 2023 Blueprint baseline commitments, not current implementation status. The same page carries the SIOC / PEDi naming note. The About header does not show a baseline freshness line. Source boundary remains a bibliographic citation of the 2023 Blueprint without a hosted PDF or an InvestSarawak file link.
+The About (`/updates/`) page lists the seven headline outcomes from Section 4.5 (printed pages 77–78), including the published RM and job figures, and the Table 4.2 roadmap phase targets for 2025, 2027, and 2030 (printed page 82). Both lists are labelled as original 2023 commitments from the Sarawak Digital Economy Blueprint 2030, and they are not current progress. The same page carries the SIOC / PEDi naming note. The About header does not show a baseline freshness line. The Source section remains a bibliographic citation of the Sarawak Digital Economy Blueprint 2030 without a hosted PDF or an InvestSarawak file link. The explorer hero and footer share the tagline from `data/site.json`.
 
 ## Colour and interaction
 
