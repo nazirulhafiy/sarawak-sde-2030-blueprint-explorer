@@ -19,14 +19,14 @@ not use PCDS project content or implementation claims.
 ## Stage 1 experience
 
 - scan-first summary metrics
-- a horizontally scrollable pillar filter, a roadmap-phase picker that stays visible without horizontal scrolling on desktop, and text search with the placeholder `Search initiatives`, aligned on one row at desktop widths and stacked cleanly on mobile
+- a horizontally scrollable pillar filter that includes the roadmap-phase picker at the end of the strip, and a text search field that shows the magnifying-glass icon, aligned on one row at desktop widths and stacked cleanly on mobile
 - search that matches name, objective, description, action, pillar, target, outcomes, lead agencies, timeline, and horizon
-- expandable initiative cards, including a printed-page cue on the collapsed card so duplicate titles such as the two `Data Centre and Services` records stay distinguishable
+- expandable initiative cards; duplicate titles such as the two `Data Centre and Services` records stay distinguishable by pillar, horizon, timeline, and original target
 - five colour-coded, display-only pillar classification pills in the same card-header role as the PCDS tracker's Sector and Enabler pills
-- original objectives, descriptions, intended outcomes, targets, timelines, lead agencies, and printed Blueprint pages on expanded cards
+- original objectives, descriptions, intended outcomes, targets, timelines, and lead agencies on expanded cards; printed Blueprint pages remain in the baseline dataset
 - a skip link as the first tab stop, and a visible keyboard focus outline on initiative cards
 - seven headline outcomes and Table 4.2 roadmap phase targets on the About page, labelled as 2023 Blueprint baseline commitments
-- a visible `2023 Blueprint baseline · Site updated` line using `LAST_UPDATED`
+- a visible `2023 Blueprint baseline · Site updated` line using `LAST_UPDATED` on the About page
 - English interface routes, with previous BM entry points temporarily serving the English experience
 - baseline and methodology route explaining the evidence boundary
 - static pre-rendering, direct routes, theme control, and responsive layouts

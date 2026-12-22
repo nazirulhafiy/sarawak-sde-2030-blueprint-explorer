@@ -71,11 +71,10 @@ entrances remain as documented under Motion refinement.
 ## Information hierarchy
 
 1. Full Blueprint identity and independent-explorer explanation in the shared Sarawak Development Monitor header rhythm
-2. Visible baseline and freshness line: `2023 Blueprint baseline · Site updated` plus `LAST_UPDATED`
-3. Four-column summary strip for pillars, roadmap phases, actions, and initiatives
-4. Pillar, roadmap-phase, and search controls
-5. Expandable initiative cards
-6. Hero-aligned product summary, methodology navigation, and independent attribution footer
+2. Four-column summary strip for pillars, roadmap phases, actions, and initiatives
+3. Pillar, roadmap-phase, and search controls
+4. Expandable initiative cards
+5. Hero-aligned product summary, methodology navigation, and independent attribution footer
 
 ## Cards
 
@@ -85,18 +84,17 @@ The collapsed card prioritises:
 - initiative title
 - short, medium, or long horizon
 - original timeline in a compact start-to-end range badge
-- printed Blueprint page (`p. 94`)
 - the complete original Blueprint target, with multi-part targets shown as compact bullet lists
 
-Two initiatives share the Blueprint title `Data Centre and Services` (`sdb-p1-s4-i11` and `sdb-p5-s2-i87`). The collapsed card distinguishes them with the pillar pill, printed page, horizon, timeline, and original target.
+Two initiatives share the Blueprint title `Data Centre and Services` (`sdb-p1-s4-i11` and `sdb-p5-s2-i87`). The collapsed card distinguishes them with the pillar pill, horizon, timeline, and original target. Printed Blueprint pages stay in the baseline dataset and are not shown on the cards.
 
 The split pillar pill is display-only while the dedicated pillar control above the cards is the primary filter. Its interactive morph implementation remains available behind a local feature constant for possible future reuse. The pill is a sibling of the disclosure button, not nested inside it, and each of the five pillars has a stable accent colour that never represents delivery status.
 
 ## Discovery controls
 
-The primary controls follow the PCDS tracker pattern. Pillars appear as a horizontally scrollable pill strip, beginning with the compact `All` state. Overflow is handled inside the strip with contextual previous and next controls, never by widening the page. At desktop widths the roadmap-phase picker sits outside that strip, between the pillars and the search field, so `Phase` stays visible without horizontal scrolling. At 760px and below, the strip remains first, the phase picker stays fully visible beneath it, and the full-width search field stacks last.
+The primary controls follow the PCDS tracker pattern. Pillars appear as a horizontally scrollable pill strip, beginning with the compact `All` state and ending with the roadmap-phase picker. Overflow is handled inside the strip with contextual previous and next controls, never by widening the page. At desktop widths the phase picker sits at the end of that strip, so it can sit out of view until the reader scrolls the strip sideways. At 760px and below, the strip remains first and the full-width search field stacks beneath it.
 
-The search field shows the placeholder `Search initiatives`. Matching covers initiative name, objective, description, strategic action, pillar, target, intended outcomes, lead agencies, original timeline, and horizon. The search input uses a 16px text size at mobile widths and on coarse touch pointers so focusing it does not trigger iOS Safari's automatic page zoom. The viewport remains normally scalable, preserving pinch zoom.
+The search field shows the magnifying-glass icon with no visible placeholder text. The input keeps the accessible name `Search`. Matching covers initiative name, objective, description, strategic action, pillar, target, intended outcomes, lead agencies, original timeline, and horizon. The search input uses a 16px text size at mobile widths and on coarse touch pointers so focusing it does not trigger iOS Safari's automatic page zoom. The viewport remains normally scalable, preserving pinch zoom.
 
 The roadmap-phase picker's closed default reads `Phase`; opening the native select exposes `All roadmap phases` and the three dated Blueprint phases. A specific selection replaces the generic closed label. In dark mode, the closed pill retains the dark theme while the operating system's light native popup uses `CanvasText` option colours so every row remains legible.
 
@@ -110,7 +108,7 @@ Applying a pillar or roadmap-phase filter briefly fades the current card grid ou
 
 Collapsed desktop cards equalise within each two-card row: the taller target list sets the row height, the paired card stretches to match, and both target callouts remain anchored to the bottom. Rows containing an expanded card return to natural heights. One-column mobile cards always remain content-driven.
 
-The expanded card keeps the horizon and timeline in the persistent header, then presents lead agencies, strategic action, and the printed Blueprint page, followed by objective, description, intended outcomes, and the full original target without repeating collapsed information. The Blueprint Target panel's left accent uses the same pillar colour as the classification pill. Printed pages are Chapter 5 references (89–154). Current implementation evidence is outside this phase of the explorer. The interface must not show a progress bar or completed-milestone count.
+The expanded card keeps the horizon and timeline in the persistent header, then presents lead agencies and strategic action, followed by objective, description, intended outcomes, and the full original target without repeating collapsed information. The Blueprint Target panel's left accent uses the same pillar colour as the classification pill. Printed pages remain Chapter 5 references (89–154) in the baseline dataset and are not shown on the cards. Current implementation evidence is outside this phase of the explorer. The interface must not show a progress bar or completed-milestone count.
 
 Where a later public name differs from the 2023 Blueprint, the expanded card keeps the Blueprint name and adds a short naming note. SIOC remains Sarawak Integrated Operation Centre on the card; later 13MP text uses Sarawak Intelligent Operations Centre. PEDi cards keep the 2023 name and note the later NADI rename.
 

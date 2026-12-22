@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import {
   BLUEPRINT_META,
   BLUEPRINT_PILLARS,
-  LAST_UPDATED,
   ROADMAP_PHASES,
 } from "./blueprintData.js";
 import { getAppEnvironment } from "./environment.js";
@@ -161,7 +160,6 @@ function InitiativeCard({
   const facts = [
     [copy.card.leadAgencies, toList(item.leadAgencies).join(", ")],
     [copy.card.action, item.action.name],
-    [copy.card.blueprintPage, item.blueprintPage ? String(item.blueprintPage) : ""],
   ].filter(([, value]) => value);
   const namingNoteKey = NAMING_NOTE_BY_ID[item.id];
   const namingNote = namingNoteKey ? copy.namingNote[namingNoteKey] : "";
@@ -205,9 +203,6 @@ function InitiativeCard({
           <span className="initiative-card-status-row">
             <span className="initiative-horizon">{copy.horizons[item.horizon] || item.horizon}</span>
             <TimelineBadge copy={copy} value={item.timeline} />
-            {item.blueprintPage ? (
-              <span className="initiative-page-badge">p. {item.blueprintPage}</span>
-            ) : null}
           </span>
         </span>
         <span className="initiative-target-callout">
@@ -383,6 +378,20 @@ function DiscoveryControls({
               {option.label}
             </button>
           ))}
+          <label className="roadmap-filter-pill">
+            <span className="visually-hidden">{copy.filters.roadmapPhase}</span>
+            {roadmapPhase === "all" && <span className="roadmap-filter-placeholder" aria-hidden="true">{copy.filters.phase}</span>}
+            <select
+              className={roadmapPhase === "all" ? "roadmap-filter-select roadmap-filter-select--placeholder" : "roadmap-filter-select"}
+              value={roadmapPhase}
+              onChange={(event) => onRoadmapPhaseChange(event.target.value)}
+            >
+              <option value="all">{copy.filters.allRoadmapPhases}</option>
+              {ROADMAP_PHASES.map((phase, index) => (
+                <option key={phase.year} value={ROADMAP_PHASE_HORIZONS[index]}>{phase.year} · {phase.name}</option>
+              ))}
+            </select>
+          </label>
         </div>
         <button
           className="filter-strip-scroll filter-strip-forward"
@@ -394,20 +403,6 @@ function DiscoveryControls({
           <span aria-hidden="true">›</span>
         </button>
       </div>
-      <label className="roadmap-filter-pill">
-        <span className="visually-hidden">{copy.filters.roadmapPhase}</span>
-        {roadmapPhase === "all" && <span className="roadmap-filter-placeholder" aria-hidden="true">{copy.filters.phase}</span>}
-        <select
-          className={roadmapPhase === "all" ? "roadmap-filter-select roadmap-filter-select--placeholder" : "roadmap-filter-select"}
-          value={roadmapPhase}
-          onChange={(event) => onRoadmapPhaseChange(event.target.value)}
-        >
-          <option value="all">{copy.filters.allRoadmapPhases}</option>
-          {ROADMAP_PHASES.map((phase, index) => (
-            <option key={phase.year} value={ROADMAP_PHASE_HORIZONS[index]}>{phase.year} · {phase.name}</option>
-          ))}
-        </select>
-      </label>
       <div className="initiative-search">
         <label className="visually-hidden" htmlFor="initiative-search-input">{copy.filters.search}</label>
         <span className="initiative-search-icon" aria-hidden="true">
@@ -421,7 +416,8 @@ function DiscoveryControls({
           type="search"
           value={query}
           onChange={(event) => onQueryChange(event.target.value)}
-          placeholder={copy.filters.searchPlaceholder}
+          placeholder=""
+          aria-label={copy.filters.search}
           autoComplete="off"
           spellCheck="false"
         />
@@ -558,9 +554,6 @@ export default function App({ language, onNavigate, headingRef, introReady = tru
             <p>{copy.header.baselineNotice}</p>
           </div>
         </header>
-        <p className="tracker-last-updated baseline-freshness">
-          {copy.header.baselineRelease} {LAST_UPDATED}
-        </p>
 
         <div className="tracker-summary-stage" onAnimationStart={(event) => { if (event.target === event.currentTarget) setSummaryStarted(true); }}><SummaryMetrics copy={copy} started={summaryStarted} /></div>
 
