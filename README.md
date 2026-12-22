@@ -14,7 +14,7 @@ The complete baseline makes the Blueprint easier to browse without presenting it
 
 Each initiative preserves its original objective, description, intended outcome, target, timeline, lead agencies, and printed Blueprint page. Expanded cards show the printed page. The About page lists the seven headline outcomes and Table 4.2 phase targets as original 2023 Blueprint baseline commitments.
 
-The interface follows the established PCDS 2030 tracker design language: stacked Sarawak Development Monitor heading, four-metric summary strip, a horizontally scrollable pillar filter with right-aligned search, two-column expandable cards, and a split top-left classification pill. The filter strip begins with the compact `All` state and retains the roadmap-phase picker alongside the five pillars. On cards, the display-only split pill reads `Pillar` plus the initiative's Blueprint pillar. Pillar colours identify Blueprint structure only; they do not represent delivery status. Layout, colour, and interaction notes are in [docs/design.md](docs/design.md).
+The interface follows the established PCDS 2030 tracker design language: stacked Sarawak Development Monitor heading, four-metric summary strip, a horizontally scrollable pillar filter with a visible roadmap-phase picker and search, two-column expandable cards, and a split top-left classification pill. The filter strip begins with the compact `All` state. The phase picker sits beside search on desktop so it stays visible without horizontal scrolling. On cards, the display-only split pill reads `Pillar` plus the initiative's Blueprint pillar. Pillar colours identify Blueprint structure only; they do not represent delivery status. Layout, colour, and interaction notes are in [docs/design.md](docs/design.md).
 
 The public interface is English-only. Legacy `/bm/` paths still resolve, and they serve the same English pages while reviewed Bahasa Melayu coverage remains in the backlog.
 
@@ -47,6 +47,7 @@ The site has a build step.
 | `npm run build:preview` | `vite build --mode preview`, prerender, and SEO check |
 | `npm run build:production` | Vite build, prerender, `dist/CNAME` for `sde2030.com`, and SEO check |
 | `npm run check:content` | Validates the Blueprint baseline dataset |
+| `npm run check:site` | Fails when canonical site title, tagline, description, or About lead is hand-typed outside `data/site.json` |
 | `npm run check:analytics` | Validates `data/analytics.json`, generated loader, helpers, and built `dist/` HTML |
 | `npm run check:seo` | Rechecks the current `dist` output without rebuilding it |
 | `npm run lint` | Runs ESLint |
@@ -72,7 +73,7 @@ Production is built from `main` by [`.github/workflows/deploy.yml`](.github/work
 
 The workflow also builds on pull requests into `main` and on manual dispatch. It uploads `dist` as a Pages artifact on every run, and the deploy job publishes that artifact only when the event is not a pull request.
 
-The production workflow runs the content validator and linter before building and prerendering the two canonical English routes and the two legacy BM entry points into `dist`.
+The production workflow runs `check:content`, `check:site`, lint, `build:production`, and `check:analytics` before prerendering the two canonical English routes and the two legacy BM entry points into `dist`.
 
 Other automation, including the weekly Dependabot check for GitHub Actions, is described in [docs/automation.md](docs/automation.md).
 

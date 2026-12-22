@@ -9,7 +9,7 @@ This repository is the independent sde2030.com Blueprint Explorer (site title in
 - Call records `initiatives`, not projects, unless a cited source explicitly identifies a project.
 - Keep original Blueprint commitments separate from later implementation evidence.
 - Never infer a current status from a passed target or timeline.
-- Treat `README.md`, `docs/product.md`, `docs/design.md`, `docs/data-methodology.md`, `docs/automation.md`, `docs/ci-docs-check.md`, and `docs/backlog.md` as project memory.
+- Treat `README.md`, `docs/product.md`, `docs/design.md`, `docs/data-methodology.md`, `docs/data-review-checklist.md`, `docs/automation.md`, `docs/ci-docs-check.md`, and `docs/backlog.md` as project memory.
 - Treat `src/blueprintData.js` as the immutable baseline dataset and `src/implementationData.js` as later public-evidence observations. Never merge the two meanings.
 - Do not introduce new dependencies without a clear maintenance benefit.
 
@@ -38,6 +38,7 @@ When opening the production site for screenshots, browser QA, or cloud-agent che
 - Install dependencies with `npm ci`.
 - Run local development with `npm run dev`.
 - Run content validation with `npm run check:content`.
+- Run site-copy validation with `npm run check:site`.
 - Run analytics checks with `npm run check:analytics` (registry, generated loader, and `dist/` after `npm run build:production`).
 - Run linting with `npm run lint`.
 - Run the local production build with `npm run build:local`.

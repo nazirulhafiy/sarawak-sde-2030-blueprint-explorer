@@ -205,6 +205,9 @@ function InitiativeCard({
           <span className="initiative-card-status-row">
             <span className="initiative-horizon">{copy.horizons[item.horizon] || item.horizon}</span>
             <TimelineBadge copy={copy} value={item.timeline} />
+            {item.blueprintPage ? (
+              <span className="initiative-page-badge">p. {item.blueprintPage}</span>
+            ) : null}
           </span>
         </span>
         <span className="initiative-target-callout">
@@ -380,20 +383,6 @@ function DiscoveryControls({
               {option.label}
             </button>
           ))}
-          <label className="roadmap-filter-pill">
-            <span className="visually-hidden">{copy.filters.roadmapPhase}</span>
-            {roadmapPhase === "all" && <span className="roadmap-filter-placeholder" aria-hidden="true">{copy.filters.phase}</span>}
-            <select
-              className={roadmapPhase === "all" ? "roadmap-filter-select roadmap-filter-select--placeholder" : "roadmap-filter-select"}
-              value={roadmapPhase}
-              onChange={(event) => onRoadmapPhaseChange(event.target.value)}
-            >
-              <option value="all">{copy.filters.allRoadmapPhases}</option>
-              {ROADMAP_PHASES.map((phase, index) => (
-                <option key={phase.year} value={ROADMAP_PHASE_HORIZONS[index]}>{phase.year} · {phase.name}</option>
-              ))}
-            </select>
-          </label>
         </div>
         <button
           className="filter-strip-scroll filter-strip-forward"
@@ -405,6 +394,20 @@ function DiscoveryControls({
           <span aria-hidden="true">›</span>
         </button>
       </div>
+      <label className="roadmap-filter-pill">
+        <span className="visually-hidden">{copy.filters.roadmapPhase}</span>
+        {roadmapPhase === "all" && <span className="roadmap-filter-placeholder" aria-hidden="true">{copy.filters.phase}</span>}
+        <select
+          className={roadmapPhase === "all" ? "roadmap-filter-select roadmap-filter-select--placeholder" : "roadmap-filter-select"}
+          value={roadmapPhase}
+          onChange={(event) => onRoadmapPhaseChange(event.target.value)}
+        >
+          <option value="all">{copy.filters.allRoadmapPhases}</option>
+          {ROADMAP_PHASES.map((phase, index) => (
+            <option key={phase.year} value={ROADMAP_PHASE_HORIZONS[index]}>{phase.year} · {phase.name}</option>
+          ))}
+        </select>
+      </label>
       <div className="initiative-search">
         <label className="visually-hidden" htmlFor="initiative-search-input">{copy.filters.search}</label>
         <span className="initiative-search-icon" aria-hidden="true">
@@ -418,7 +421,7 @@ function DiscoveryControls({
           type="search"
           value={query}
           onChange={(event) => onQueryChange(event.target.value)}
-          placeholder=""
+          placeholder={copy.filters.searchPlaceholder}
           autoComplete="off"
           spellCheck="false"
         />
@@ -521,7 +524,18 @@ export default function App({ language, onNavigate, headingRef, introReady = tru
     const needle = query.trim().toLocaleLowerCase();
     return (pillar === "all" || item.pillar.id === pillar)
       && (roadmapPhase === "all" || item.horizon === roadmapPhase)
-      && (!needle || [item.name, item.objective, item.description, item.action.name, item.pillar.name]
+      && (!needle || [
+        item.name,
+        item.objective,
+        item.description,
+        item.action.name,
+        item.pillar.name,
+        item.target,
+        ...toList(item.outcomes),
+        ...toList(item.leadAgencies),
+        item.timeline,
+        item.horizon,
+      ]
         .filter(Boolean)
         .join(" ")
         .toLocaleLowerCase()
@@ -532,7 +546,6 @@ export default function App({ language, onNavigate, headingRef, introReady = tru
   const filterIndexDenominator = Math.max(visible.length - 1, 1);
   return (
     <div className={`app-shell tracker-shell${introReady ? " tracker-shell--intro-ready" : ""}${returning ? " tracker-shell--returning" : ""}`} style={{ fontFamily: FONT_STACK }}>
-      <a className="skip-link" href="#initiatives">{copy.accessibility.skipToInitiatives}</a>
       <main className="explorer-main">
         <header className="explorer-header">
           <div className="header-meta-row"><p className="tracker-kicker">{copy.header.kicker}</p></div>
@@ -561,7 +574,7 @@ export default function App({ language, onNavigate, headingRef, introReady = tru
           onRoadmapPhaseChange={(value) => transitionFilter(() => setRoadmapPhase(value))}
         />
 
-        <section id="initiatives" className="initiatives-section" aria-label={copy.accessibility.initiatives}>
+        <section id="initiatives" className="initiatives-section" aria-label={copy.accessibility.initiatives} tabIndex={-1}>
           <div className="initiative-filter-status">
             {activePillarName && (
               <button className="classification-clear-button" type="button" onClick={() => transitionFilter(() => setPillar("all"))}>
