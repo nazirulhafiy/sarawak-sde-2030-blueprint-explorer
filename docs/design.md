@@ -16,8 +16,10 @@ English site title, home tagline, meta description, and About lead are owned onl
 | --- | --- |
 | `title` | Header and footer brand, `og:site_name`, JSON-LD `WebSite.name`, nav `aria-label` |
 | `tagline` | Explorer hero intro (`copy.header.intro`) and footer note (with baseline notice) |
-| `description` | Home route `<title>` suffix pair via `SITE_DOCUMENT_TITLE`, meta / `og` / `twitter` descriptions on the tracker route |
+| `description` | Home route meta / `og` / `twitter` descriptions on the tracker route |
 | `about_lead` | About (`/updates/`) page intro (`copy.methodologyPage.intro`) |
+
+The home document title is `SITE_DOCUMENT_TITLE` in `src/siteCopy.js`: `Sarawak Digital Economy Blueprint 2030: 106 initiatives, 5 pillars`. It is written into `<title>`, Open Graph, and Twitter titles. The visible brand title remains `data/site.json` `title`.
 
 `index.html` uses `__SITE_*__` placeholders for first paint; prerender and client `documentMetadata` replace them from route metadata and `siteCopy`. `npm run check:site` fails CI when canonical wording appears outside `data/site.json`.
 
@@ -83,17 +85,20 @@ The collapsed card prioritises:
 - initiative title
 - short, medium, or long horizon
 - original timeline in a compact start-to-end range badge
+- printed Blueprint page (`p. 94`)
 - the complete original Blueprint target, with multi-part targets shown as compact bullet lists
+
+Two initiatives share the Blueprint title `Data Centre and Services` (`sdb-p1-s4-i11` and `sdb-p5-s2-i87`). The collapsed card distinguishes them with the pillar pill, printed page, horizon, timeline, and original target.
 
 The split pillar pill is display-only while the dedicated pillar control above the cards is the primary filter. Its interactive morph implementation remains available behind a local feature constant for possible future reuse. The pill is a sibling of the disclosure button, not nested inside it, and each of the five pillars has a stable accent colour that never represents delivery status.
 
 ## Discovery controls
 
-The primary controls follow the PCDS tracker pattern. Pillars appear as a horizontally scrollable pill strip, beginning with the compact `All` state. Overflow is handled inside the strip with contextual previous and next controls, never by widening the page. The search field is fixed to the right at desktop widths. At 760px and below, the strip remains first and the full-width search field stacks beneath it.
+The primary controls follow the PCDS tracker pattern. Pillars appear as a horizontally scrollable pill strip, beginning with the compact `All` state. Overflow is handled inside the strip with contextual previous and next controls, never by widening the page. At desktop widths the roadmap-phase picker sits outside that strip, between the pillars and the search field, so `Phase` stays visible without horizontal scrolling. At 760px and below, the strip remains first, the phase picker stays fully visible beneath it, and the full-width search field stacks last.
 
-The search input uses a 16px text size at mobile widths and on coarse touch pointers so focusing it does not trigger iOS Safari's automatic page zoom. The viewport remains normally scalable, preserving pinch zoom.
+The search field shows the placeholder `Search initiatives`. Matching covers initiative name, objective, description, strategic action, pillar, target, intended outcomes, lead agencies, original timeline, and horizon. The search input uses a 16px text size at mobile widths and on coarse touch pointers so focusing it does not trigger iOS Safari's automatic page zoom. The viewport remains normally scalable, preserving pinch zoom.
 
-The roadmap-phase picker is the final pill inside the scrollable strip. Its closed default reads `Phase`; opening the native select exposes `All roadmap phases` and the three dated Blueprint phases. A specific selection replaces the generic closed label. In dark mode, the closed pill retains the dark theme while the operating system's light native popup uses `CanvasText` option colours so every row remains legible.
+The roadmap-phase picker's closed default reads `Phase`; opening the native select exposes `All roadmap phases` and the three dated Blueprint phases. A specific selection replaces the generic closed label. In dark mode, the closed pill retains the dark theme while the operating system's light native popup uses `CanvasText` option colours so every row remains legible.
 
 The default card order is short term, medium term, then long term. Within each horizon, cards are ordered by estimated target display height so long multi-part targets pair with similarly sized targets and shorter cards pair together. Equal-weight targets retain their original Blueprint order.
 
@@ -119,7 +124,7 @@ The About (`/updates/`) page lists the seven headline outcomes from Section 4.5 
 - Use the SDE cobalt-blue accent system (`#3155c6`) while retaining the SDE favicon and all SDE-specific content.
 - Give each pillar a stable accent colour.
 - Match the PCDS card rhythm: two-column desktop grid, compact top-right chevron, bordered target callout, subtle hover lift, and one-column mobile cards.
-- Preserve visible focus states, reduced-motion support, and keyboard-accessible expansion.
+- Preserve visible focus states, reduced-motion support, and keyboard-accessible expansion. Keyboard focus on an initiative card draws a 3px brand `:focus-visible` outline on the card, because the card clips the inner trigger outline. The skip link is the first tab stop on the explorer, before the primary navigation, and jumps to `#initiatives`.
 - Keep filters compact and usable at 320px without clipped labels or horizontal page overflow; filter overflow belongs inside the horizontal strip.
 - Use badges for Blueprint taxonomy, not delivery status or decorative gamification.
 - Count summary values into place on initial load, while exposing final totals to assistive technology and bypassing animation for reduced-motion preferences.

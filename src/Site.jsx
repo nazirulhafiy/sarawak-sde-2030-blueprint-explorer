@@ -188,6 +188,7 @@ export default function Site({ route }) {
 
   return (
     <>
+      <a className="skip-link" href="#initiatives">{copy.accessibility.skipToInitiatives}</a>
       {navigation}
       <App language={activeRoute.language} onNavigate={navigate} headingRef={pageHeadingRef} introReady={navIntroDone} returning={skipIntro} />
       <BackToTop label={copy.accessibility.backToTop} />

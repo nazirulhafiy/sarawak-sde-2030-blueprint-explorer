@@ -4,7 +4,7 @@
 
 [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) runs on pushes to `main`, pull requests targeting `main`, and manual `workflow_dispatch`.
 
-Each run installs dependencies with `npm ci`, then runs `npm run check:content`, `npm run lint`, and `npm run build:production`. It uploads `dist` as a GitHub Pages artifact.
+Each run installs dependencies with `npm ci`, then runs `npm run check:content`, `npm run check:site`, `npm run lint`, `npm run build:production`, and `npm run check:analytics`. It uploads `dist` as a GitHub Pages artifact.
 
 The deploy job publishes that artifact through the `github-pages` environment to [sde2030.com](https://sde2030.com). It runs when the event is a push to `main` or a manual dispatch. Pull requests build and upload the artifact, and they do not publish.
 

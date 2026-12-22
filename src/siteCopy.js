@@ -16,4 +16,5 @@ function loadSiteCopy() {
 
 export const SITE_COPY = loadSiteCopy();
 
-export const SITE_DOCUMENT_TITLE = `${SITE_COPY.title} | Sarawak Development Monitor`;
+export const SITE_DOCUMENT_TITLE =
+  "Sarawak Digital Economy Blueprint 2030: 106 initiatives, 5 pillars";

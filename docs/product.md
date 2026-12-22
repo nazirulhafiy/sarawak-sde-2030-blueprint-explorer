@@ -19,17 +19,19 @@ not use PCDS project content or implementation claims.
 ## Stage 1 experience
 
 - scan-first summary metrics
-- a horizontally scrollable pillar filter, compact roadmap-phase picker, and text search aligned on one row at desktop widths and stacked cleanly on mobile
-- expandable initiative cards
+- a horizontally scrollable pillar filter, a roadmap-phase picker that stays visible without horizontal scrolling on desktop, and text search with the placeholder `Search initiatives`, aligned on one row at desktop widths and stacked cleanly on mobile
+- search that matches name, objective, description, action, pillar, target, outcomes, lead agencies, timeline, and horizon
+- expandable initiative cards, including a printed-page cue on the collapsed card so duplicate titles such as the two `Data Centre and Services` records stay distinguishable
 - five colour-coded, display-only pillar classification pills in the same card-header role as the PCDS tracker's Sector and Enabler pills
 - original objectives, descriptions, intended outcomes, targets, timelines, lead agencies, and printed Blueprint pages on expanded cards
+- a skip link as the first tab stop, and a visible keyboard focus outline on initiative cards
 - seven headline outcomes and Table 4.2 roadmap phase targets on the About page, labelled as 2023 Blueprint baseline commitments
 - a visible `2023 Blueprint baseline · Site updated` line using `LAST_UPDATED`
 - English interface routes, with previous BM entry points temporarily serving the English experience
 - baseline and methodology route explaining the evidence boundary
 - static pre-rendering, direct routes, theme control, and responsive layouts
 - a localized Back to top control on both routes, using a compact arrow-only button on mobile
-- route-specific search metadata, English-only `hreflang` links, structured data, and a validated sitemap
+- route-specific search metadata, including a home title and description that name the 2023 Sarawak Digital Economy Blueprint, 106 initiatives, and 5 pillars; English-only `hreflang` links, structured data, and a validated sitemap whose `lastmod` and JSON-LD `dateModified` follow `LAST_UPDATED`
 
 ## Deferred implementation research
 

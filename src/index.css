@@ -72,7 +72,8 @@ select:focus-visible {
   outline: 3px solid var(--brand);
 }
 
-.page-heading:focus { outline: none; }
+.page-heading:focus,
+.initiatives-section:focus { outline: none; }
 
 .app-shell {
   min-height: 100vh;
@@ -397,7 +398,7 @@ html[data-theme="light"] .theme-icon-rays { opacity: 1; transform: rotate(0) sca
 
 .discovery-controls {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(210px, 240px);
+  grid-template-columns: minmax(0, 1fr) auto minmax(180px, 240px);
   gap: 12px;
   align-items: center;
   margin: 0 0 16px;
@@ -510,6 +511,7 @@ html[data-theme="light"] .theme-icon-rays { opacity: 1; transform: rotate(0) sca
   display: flex;
   align-items: center;
   min-width: 104px;
+  max-width: 280px;
 }
 
 .roadmap-filter-pill::after {
@@ -536,7 +538,9 @@ html[data-theme="light"] .theme-icon-rays { opacity: 1; transform: rotate(0) sca
 
 .roadmap-filter-select {
   appearance: none;
-  width: 100%;
+  width: auto;
+  min-width: 104px;
+  max-width: 280px;
   min-height: 38px;
   padding: 0 32px 0 14px;
   border: 0;
@@ -549,7 +553,10 @@ html[data-theme="light"] .theme-icon-rays { opacity: 1; transform: rotate(0) sca
   font-weight: 750;
 }
 
-.roadmap-filter-select--placeholder { color: transparent; }
+.roadmap-filter-select--placeholder {
+  width: 104px;
+  color: transparent;
+}
 .roadmap-filter-select--placeholder option { color: CanvasText; }
 
 html[data-theme="dark"] .roadmap-filter-select {
@@ -937,6 +944,7 @@ html[data-theme="dark"] .roadmap-filter-select {
 }
 
 .initiative-horizon,
+.initiative-page-badge,
 .initiative-timeline-badge {
   display: inline-flex;
   align-items: center;
@@ -1035,6 +1043,10 @@ html[data-theme="dark"] .roadmap-filter-select {
   color: var(--brand);
 }
 
+.initiative-card-trigger:focus-visible {
+  outline: none;
+}
+
 .initiative-card-trigger:focus-visible .initiative-card-chevron,
 .initiative-card-trigger:active .initiative-card-chevron {
   transform: translateY(-1px);
@@ -1048,6 +1060,11 @@ html[data-theme="dark"] .roadmap-filter-select {
   transform: translateY(-3px);
   border-color: color-mix(in srgb, var(--text-secondary) 28%, var(--border-strong));
   box-shadow: var(--card-hover-shadow);
+}
+
+.initiative-card:has(.initiative-card-trigger:focus-visible) {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
 }
 
 .initiative-details {
@@ -1436,6 +1453,9 @@ body:has(.environment-badge) .back-to-top {
     gap: 9px;
     margin-bottom: 14px;
   }
+  .roadmap-filter-pill { justify-self: stretch; max-width: 100%; }
+  .roadmap-filter-select,
+  .roadmap-filter-select--placeholder { width: 100%; max-width: none; }
   .initiative-search input { font-size: 16px; }
   .filter-strip { width: 100%; padding-right: 32px; }
   .filter-strip-scroll { width: 30px; height: 36px; }
@@ -1665,7 +1685,7 @@ html[data-interface="v2"] .summary-metrics div { min-height: 78px; padding: 13px
 html[data-interface="v2"] .summary-metrics strong { font-size: 25px; font-weight: 550; }
 html[data-interface="v2"] .summary-metrics > div > span { margin-top: 7px; font-size: 10px; font-weight: 600; letter-spacing: .08em; }
 
-html[data-interface="v2"] .discovery-controls { grid-template-columns: minmax(0, 1fr) minmax(220px, 270px); margin: 32px 0 26px; }
+html[data-interface="v2"] .discovery-controls { grid-template-columns: minmax(0, 1fr) auto minmax(220px, 270px); margin: 32px 0 26px; }
 html[data-interface="v2"] .filter-pill, html[data-interface="v2"] .roadmap-filter-pill { min-height: 40px; border-color: var(--border); background: var(--surface); font-weight: 500; }
 html[data-interface="v2"] .filter-pill--active { border-color: var(--brand); background: var(--brand); color: #fff; }
 html[data-interface="v2"] .initiative-search { min-height: 40px; border-color: transparent; border-radius: 999px; background: var(--surface-subtle); }
@@ -1683,6 +1703,7 @@ html[data-interface="v2"][data-theme="dark"] .tracker-title-product::after {
 html[data-interface="v2"] .initiative-search input { font-size: 14px; }
 html[data-interface="v2"] .initiative-card { border-color: var(--border); border-radius: 20px; background: var(--surface-subtle); box-shadow: none; }
 html[data-interface="v2"] .initiative-card:hover, html[data-interface="v2"] .initiative-card:has(.initiative-card-trigger:focus-visible) { border-color: color-mix(in srgb, var(--text-secondary) 28%, var(--border-strong)); box-shadow: var(--card-hover-shadow); transform: translateY(-3px); }
+html[data-interface="v2"] .initiative-card:has(.initiative-card-trigger:focus-visible) { outline: 3px solid var(--brand); outline-offset: 3px; }
 html[data-interface="v2"] .initiative-card-title { font-weight: 550; letter-spacing: -.5px; }
 html[data-interface="v2"] .initiative-card-chevron {
   width: 28px;
@@ -1762,6 +1783,7 @@ html[data-interface="v2"] .updates-main .baseline-freshness {
   html[data-interface="v2"] .tracker-summary-stage { padding: 12px 0; }
   html[data-interface="v2"] .summary-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   html[data-interface="v2"] .discovery-controls { grid-template-columns: 1fr; margin-top: 24px; }
+  html[data-interface="v2"] .roadmap-filter-pill { justify-self: start; }
   html[data-interface="v2"] .initiative-search input { font-size: 16px; }
   html[data-interface="v2"] .initiative-card { border-radius: 18px; }
   html[data-interface="v2"] .updates-main > header { padding: 48px 0 32px; }
