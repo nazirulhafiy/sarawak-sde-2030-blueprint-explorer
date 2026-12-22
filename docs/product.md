@@ -22,7 +22,9 @@ not use PCDS project content or implementation claims.
 - a horizontally scrollable pillar filter, compact roadmap-phase picker, and text search aligned on one row at desktop widths and stacked cleanly on mobile
 - expandable initiative cards
 - five colour-coded, display-only pillar classification pills in the same card-header role as the PCDS tracker's Sector and Enabler pills
-- original objectives, descriptions, intended outcomes, targets, timelines, and lead agencies
+- original objectives, descriptions, intended outcomes, targets, timelines, lead agencies, and printed Blueprint pages on expanded cards
+- seven headline outcomes and Table 4.2 roadmap phase targets on the About page, labelled as 2023 Blueprint baseline commitments
+- a visible `2023 Blueprint baseline · Site updated` line using `LAST_UPDATED`
 - English interface routes, with previous BM entry points temporarily serving the English experience
 - baseline and methodology route explaining the evidence boundary
 - static pre-rendering, direct routes, theme control, and responsive layouts

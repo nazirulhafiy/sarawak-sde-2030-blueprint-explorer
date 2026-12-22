@@ -23,7 +23,7 @@ English site title, home tagline, meta description, and About lead are owned onl
 
 ## About / methodology page
 
-`src/UpdatesPage.jsx` renders `copy.methodologyPage.sections` from `src/localization.js`. Each section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository.
+`src/UpdatesPage.jsx` renders the seven Blueprint outcomes, Table 4.2 phase targets, and the naming note from `src/blueprintData.js` and `src/localization.js`, then `copy.methodologyPage.sections`. Each methodology section is `[title, text]`, optionally with a string `id` as the third entry (for example `data-use`). Source boundary cites *Sarawak Digital Economy Blueprint 2030* (Economic Planning Unit Sarawak and Sarawak Multimedia Authority, 2023). The explorer does not host that PDF under `public/` or elsewhere in the repository, and the Source boundary does not link an external PDF file.
 
 The type stack is `Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`. Inter is named in CSS and is not a self-hosted file; the browser uses it when it is installed and otherwise uses the system fallbacks.
 
@@ -69,10 +69,11 @@ entrances remain as documented under Motion refinement.
 ## Information hierarchy
 
 1. Full Blueprint identity and independent-explorer explanation in the shared Sarawak Development Monitor header rhythm
-2. Four-column summary strip for pillars, roadmap phases, actions, and initiatives
-3. Pillar, roadmap-phase, and search controls
-4. Expandable initiative cards
-5. Hero-aligned product summary, methodology navigation, and independent attribution footer
+2. Visible baseline and freshness line: `2023 Blueprint baseline · Site updated` plus `LAST_UPDATED`
+3. Four-column summary strip for pillars, roadmap phases, actions, and initiatives
+4. Pillar, roadmap-phase, and search controls
+5. Expandable initiative cards
+6. Hero-aligned product summary, methodology navigation, and independent attribution footer
 
 ## Cards
 
@@ -104,7 +105,13 @@ Applying a pillar or roadmap-phase filter briefly fades the current card grid ou
 
 Collapsed desktop cards equalise within each two-card row: the taller target list sets the row height, the paired card stretches to match, and both target callouts remain anchored to the bottom. Rows containing an expanded card return to natural heights. One-column mobile cards always remain content-driven.
 
-The expanded card keeps the horizon and timeline in the persistent header, then presents lead agencies on the left, strategic action on the right, followed by objective, description, intended outcomes, and the full original target without repeating collapsed information. The Blueprint Target panel's left accent uses the same pillar colour as the classification pill. Printed Blueprint pages remain in the source dataset but are not shown in the card. Current implementation evidence is outside this phase of the explorer. The interface must not show a progress bar or completed-milestone count.
+The expanded card keeps the horizon and timeline in the persistent header, then presents lead agencies, strategic action, and the printed Blueprint page, followed by objective, description, intended outcomes, and the full original target without repeating collapsed information. The Blueprint Target panel's left accent uses the same pillar colour as the classification pill. Printed pages are Chapter 5 references (89–154). Current implementation evidence is outside this phase of the explorer. The interface must not show a progress bar or completed-milestone count.
+
+Where a later public name differs from the 2023 Blueprint, the expanded card keeps the Blueprint name and adds a short naming note. SIOC remains Sarawak Integrated Operation Centre on the card; later 13MP text uses Sarawak Intelligent Operations Centre. PEDi cards keep the 2023 name and note the later NADI rename.
+
+## Baseline commitments on About
+
+The About (`/updates/`) page lists the seven headline outcomes from Section 4.5 (printed pages 77–78), including the published RM and job figures, and the Table 4.2 roadmap phase targets for 2025, 2027, and 2030 (printed page 82). Both lists are labelled as original 2023 Blueprint baseline commitments, not current implementation status. The same page carries the SIOC / PEDi naming note and the baseline freshness line. Source boundary remains a bibliographic citation of the 2023 Blueprint without a hosted PDF or an InvestSarawak file link.
 
 ## Colour and interaction
 

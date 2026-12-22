@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import {
   BLUEPRINT_META,
   BLUEPRINT_PILLARS,
+  LAST_UPDATED,
   ROADMAP_PHASES,
 } from "./blueprintData.js";
 import { getAppEnvironment } from "./environment.js";
@@ -28,6 +29,11 @@ const PILLAR_COLORS = {
 };
 const HORIZON_ORDER = { short: 0, medium: 1, long: 2 };
 const ROADMAP_PHASE_HORIZONS = ["short", "medium", "long"];
+const NAMING_NOTE_BY_ID = {
+  "sdb-p1-s1-i2": "sioc",
+  "sdb-p5-s6-i96": "pedi",
+  "sdb-p5-s7-i99": "pedi",
+};
 
 function flattenInitiatives() {
   return BLUEPRINT_PILLARS.flatMap((pillar) =>
@@ -155,7 +161,10 @@ function InitiativeCard({
   const facts = [
     [copy.card.leadAgencies, toList(item.leadAgencies).join(", ")],
     [copy.card.action, item.action.name],
+    [copy.card.blueprintPage, item.blueprintPage ? String(item.blueprintPage) : ""],
   ].filter(([, value]) => value);
+  const namingNoteKey = NAMING_NOTE_BY_ID[item.id];
+  const namingNote = namingNoteKey ? copy.namingNote[namingNoteKey] : "";
   const pillarActive = activePillar === item.pillar.id;
 
   return (
@@ -209,6 +218,7 @@ function InitiativeCard({
             <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
           ))}
         </dl>
+        {namingNote && <p className="initiative-naming-note">{namingNote}</p>}
         <section><h3>{copy.card.objective}</h3><SourceText value={item.objective} /></section>
         {item.description && <section><h3>{copy.card.description}</h3><SourceText value={item.description} /></section>}
         {toList(item.outcomes).length > 0 && <section><h3>{copy.card.outcomes}</h3><SourceText value={item.outcomes} /></section>}
@@ -535,6 +545,9 @@ export default function App({ language, onNavigate, headingRef, introReady = tru
             <p>{copy.header.baselineNotice}</p>
           </div>
         </header>
+        <p className="tracker-last-updated baseline-freshness">
+          {copy.header.baselineRelease} {LAST_UPDATED}
+        </p>
 
         <div className="tracker-summary-stage" onAnimationStart={(event) => { if (event.target === event.currentTarget) setSummaryStarted(true); }}><SummaryMetrics copy={copy} started={summaryStarted} /></div>
 
