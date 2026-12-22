@@ -134,7 +134,7 @@ const EN = {
     sections: [
       [
         "What this release contains",
-        "The original five pillars, 31 strategic actions, 106 initiatives, three roadmap phases, seven Blueprint outcomes and printed page references. The seven outcomes and Table 4.2 phase targets are listed on this page. Expanded initiative cards show the printed Blueprint page.",
+        "The original five pillars, 31 strategic actions, 106 initiatives, three roadmap phases, seven Blueprint outcomes and printed page references. The seven outcomes and Table 4.2 phase targets are listed on this page.",
       ],
       [
         "What it does not claim",
@@ -142,7 +142,7 @@ const EN = {
       ],
       [
         "How initiative cards are structured",
-        "Each card preserves its pillar, strategic action, objective, description, intended outcomes, original target, timeline, named lead agencies and printed Blueprint page.",
+        "Each card preserves its pillar, strategic action, objective, description, intended outcomes, original target, timeline and named lead agencies. Printed Blueprint pages remain recorded in the baseline dataset.",
       ],
       [
         "Source boundary",
@@ -269,7 +269,7 @@ const MS = {
     sections: [
       [
         "Kandungan keluaran ini",
-        "Lima teras asal, 31 tindakan strategik, 106 inisiatif, tiga fasa hala tuju, tujuh hasil Blueprint dan rujukan halaman bercetak. Tujuh hasil dan sasaran fasa Jadual 4.2 disenaraikan pada halaman ini. Kad inisiatif yang dikembangkan menunjukkan halaman Blueprint bercetak.",
+        "Lima teras asal, 31 tindakan strategik, 106 inisiatif, tiga fasa hala tuju, tujuh hasil Blueprint dan rujukan halaman bercetak. Tujuh hasil dan sasaran fasa Jadual 4.2 disenaraikan pada halaman ini.",
       ],
       [
         "Perkara yang tidak dituntut",
@@ -277,7 +277,7 @@ const MS = {
       ],
       [
         "Struktur kad inisiatif",
-        "Setiap kad mengekalkan teras, tindakan strategik, objektif, huraian, hasil yang dimaksudkan, sasaran, garis masa asal, agensi peneraju dan halaman Blueprint bercetak.",
+        "Setiap kad mengekalkan teras, tindakan strategik, objektif, huraian, hasil yang dimaksudkan, sasaran, garis masa asal dan agensi peneraju. Halaman Blueprint bercetak kekal direkod dalam set data asas.",
       ],
       [
         "Batas sumber",
